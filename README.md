@@ -10,5 +10,5 @@ Published builds are available from [GitHub Releases](https://github.com/deville
 
 Release assets may include:
 
-- Windows NSIS installers, blockmaps, and ;
-- macOS DMG and ZIP packages, blockmaps, and .
+- Windows NSIS installers, blockmaps, and `latest.yml`;
+- macOS DMG and ZIP packages, blockmaps, and `latest-mac.yml`.
